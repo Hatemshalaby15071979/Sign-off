@@ -1,4 +1,6 @@
 <div align="center">
+  
+<img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png" alt="Helix Solutions" width="72" height="72" style="margin-bottom:0.5rem">
 
 # Signoff
 
@@ -15,6 +17,11 @@
 **Offline by construction** — the pack is built with no network access (`--network none` in CI).
 
 </div>
+
+<p float="left">
+  <strong>Signoff 0.1.0</strong><br>
+  <span style="font-size:0.9em;color:#93aaa0">by Helix Solutions</span>
+</p>
 
 ## What is this?
 
