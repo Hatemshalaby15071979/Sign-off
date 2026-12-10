@@ -29,7 +29,7 @@
      the CI badge above is the live status. -->
 <!-- badges:end -->
 
-## What is this?
+## What this is and why it's here
 
 Signoff answers a question operations leaders actually ask: **"how did AI touch our customers?"** — with evidence, not adjectives.
 
